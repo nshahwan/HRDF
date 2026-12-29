@@ -1,0 +1,184 @@
+/* cards-icon-link: source .contact-us .row.g-4 > .col-12.col-md-6.col-lg-3 > .about-card */
+
+/* layout: Bootstrap row with g-4 gutters (-12px inline, -24px top, 24px bottom) */
+.cards-icon-link {
+  margin: -24px -12px 24px;
+  color: var(--text-color);
+  text-align: start;
+}
+
+.cards-icon-link ul {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin: 0;
+  padding: 24px 12px 0;
+  list-style: none;
+}
+
+.cards-icon-link .cards-icon-link-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 40px 16px 26px;
+}
+
+.cards-icon-link .cards-icon-link-card-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-block-end: 25px;
+  border-radius: 50%;
+}
+
+.cards-icon-link .cards-icon-link-card-icon picture {
+  display: contents;
+}
+
+.cards-icon-link .cards-icon-link-card-icon img,
+.cards-icon-link .cards-icon-link-card-icon .icon {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: fill;
+}
+
+.cards-icon-link .cards-icon-link-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+}
+
+.cards-icon-link .cards-icon-link-card-body h2,
+.cards-icon-link .cards-icon-link-card-body h3,
+.cards-icon-link .cards-icon-link-card-body h4 {
+  margin: 0;
+  font-family: var(--heading-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.cards-icon-link .cards-icon-link-card-body p {
+  min-height: 80px;
+  margin: 0 0 16px;
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  font-weight: 400;
+  line-height: 27.2px;
+}
+
+.cards-icon-link .cards-icon-link-card-body p.cards-icon-link-card-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  min-height: 0;
+  margin: auto 0 0;
+  padding-block-start: 16px;
+}
+
+/* CTA: source .btn.btn-primary */
+main .cards-icon-link .cards-icon-link-card-cta a:any-link {
+  box-sizing: border-box;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-s);
+  padding: 0 16px;
+  font-family: var(--body-font-medium);
+  font-size: var(--body-font-size-m);
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+  outline: 0 none;
+  transition: all var(--transition-base);
+}
+
+@media (width >= 768px) {
+  .cards-icon-link ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards-icon-link .cards-icon-link-card {
+    align-items: flex-start;
+  }
+
+  .cards-icon-link .cards-icon-link-card-body {
+    align-items: stretch;
+  }
+
+  .cards-icon-link .cards-icon-link-card-body p.cards-icon-link-card-cta {
+    justify-content: flex-start;
+  }
+}
+
+@media (width >= 992px) {
+  .cards-icon-link ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .cards-icon-link .cards-icon-link-card {
+    padding-block-end: 15px;
+  }
+
+  .cards-icon-link .cards-icon-link-card-body p.cards-icon-link-card-cta {
+    padding-block-start: 11px;
+  }
+}
+
+/* light-2 colourway: white shadowed tiles on the light-mint band */
+.cards-icon-link.light-2 .cards-icon-link-card {
+  border-radius: 16px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px -2px rgb(16 24 40 / 10%);
+}
+
+.cards-icon-link.light-2 .cards-icon-link-card-icon {
+  background-color: #f3fcf6;
+}
+
+.cards-icon-link.light-2 .cards-icon-link-card-body h2,
+.cards-icon-link.light-2 .cards-icon-link-card-body h3,
+.cards-icon-link.light-2 .cards-icon-link-card-body h4,
+.cards-icon-link.light-2 .cards-icon-link-card-body p {
+  color: var(--brand-slate-dark);
+}
+
+main .cards-icon-link.light-2 .cards-icon-link-card-cta a:any-link {
+  background-color: var(--brand-green);
+  color: #fff;
+}
+
+main .cards-icon-link.light-2 .cards-icon-link-card-cta a:any-link:hover {
+  border-color: var(--brand-green-dark);
+  background-color: var(--brand-green-dark);
+  color: #fff;
+}
+
+main .cards-icon-link.light-2 .cards-icon-link-card-cta a:any-link:focus-visible {
+  border-color: #14573a;
+  outline: 2px solid var(--text-color);
+  outline-offset: 0;
+  background-color: #14573a;
+  box-shadow: 0 0 0 2px #fff;
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main .cards-icon-link .cards-icon-link-card-cta a:any-link {
+    transition: none;
+  }
+}

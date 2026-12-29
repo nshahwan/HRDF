@@ -1,0 +1,24 @@
+{
+  "variantName": "breadcrumb-tools",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "list + link",
+    "purpose": "Breadcrumb trail with listen / email / share / print page tools"
+  },
+  "contentPattern": {
+    "structure": "Row 1: breadcrumb links (list or paragraph; trailing plain text = current page). Row 2 (optional): one tool per list item or paragraph — listen, email, share, print (text, link or :icon:)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_5280b8374da6"
+  ],
+  "usage": "Top of every inner page, directly under the header.",
+  "reuseGuidance": "Use once per page; do not use for in-page navigation.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

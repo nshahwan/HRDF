@@ -1,0 +1,24 @@
+{
+  "variantName": "hero-banner",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "image + text + link",
+    "purpose": "Full-bleed homepage hero with background image, tagline and CTA"
+  },
+  "contentPattern": {
+    "structure": "Row 1: background image. Row 2: tagline text and CTA link."
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_02318a605fd4"
+  ],
+  "usage": "Homepage top.",
+  "reuseGuidance": "One per page.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

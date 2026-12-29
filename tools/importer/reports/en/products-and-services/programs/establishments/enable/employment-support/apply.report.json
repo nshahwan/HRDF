@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/enable/employment-support/apply/",
+  "path": "en/products-and-services/programs/establishments/enable/employment-support/apply",
+  "timestamp": "2026-12-29T13:15:10.021Z",
+  "title": "Submitting an Employment Support Application | Hadf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

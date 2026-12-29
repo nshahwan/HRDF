@@ -1,0 +1,164 @@
+/*
+ * page-feedback: source .feedback-section ("Was this page helpful?")
+ * Full-bleed white band with a 2px green top border; content sits in the
+ * source Bootstrap container (12px gutters, 540/720/960/1140/1320px).
+ * Source breakpoint for the row layout is Bootstrap md (768px).
+ */
+main .section > .page-feedback-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.page-feedback {
+  border-block-start: 2px solid var(--brand-green);
+  background-color: #fff;
+  color: var(--text-color);
+}
+
+.page-feedback .page-feedback-header {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+  padding: 24px var(--content-gutter);
+}
+
+.page-feedback .page-feedback-question,
+.page-feedback .page-feedback-question p {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  font-weight: 400;
+  line-height: var(--content-line-height);
+}
+
+.page-feedback .page-feedback-result,
+.page-feedback .page-feedback-result p {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-s);
+  font-weight: 400;
+  line-height: 21px;
+}
+
+/* source: buttons are "order-last" on mobile, inline at md+ */
+.page-feedback .page-feedback-actions {
+  display: flex;
+  order: 1;
+  gap: 16px;
+}
+
+.page-feedback .page-feedback-thanks {
+  display: flex;
+  order: 1;
+  align-items: center;
+  min-height: 40px;
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+.page-feedback .page-feedback-thanks:focus {
+  outline: none;
+}
+
+.page-feedback .page-feedback-actions[hidden],
+.page-feedback .page-feedback-thanks[hidden] {
+  display: none;
+}
+
+/* source: btn btn-primary px-3 */
+.page-feedback .page-feedback-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-s);
+  padding: 0 16px;
+  background-color: var(--brand-green);
+  color: #fff;
+  font-family: var(--body-font-medium);
+  font-size: var(--body-font-size-m);
+  font-weight: 400;
+  line-height: 24px;
+  white-space: nowrap;
+  cursor: pointer;
+  outline-width: 0;
+  outline-offset: 0;
+}
+
+.page-feedback .page-feedback-button:hover {
+  border-color: var(--brand-green-dark);
+  background-color: var(--brand-green-dark);
+  color: #fff;
+}
+
+/* source .btn-primary:focus-visible: darker bg, white 2px ring inside a 2px dark outline */
+.page-feedback .page-feedback-button:focus-visible {
+  border-color: rgb(20 87 58);
+  outline: 2px solid var(--text-color);
+  outline-offset: 2px;
+  background-color: rgb(20 87 58);
+  box-shadow: 0 0 0 2px #fff;
+  color: #fff;
+}
+
+/* source Bootstrap .btn transition (all 0.3s ease-in-out): the focus outline grows and darkens
+   with the fill; instant state changes when the user prefers reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .page-feedback .page-feedback-button {
+    transition: background-color var(--transition-base), border-color var(--transition-base), color var(--transition-base), box-shadow var(--transition-base), outline-color var(--transition-base), outline-width var(--transition-base), outline-offset var(--transition-base);
+  }
+}
+
+@media (width >= 576px) {
+  .page-feedback .page-feedback-header {
+    max-width: 540px;
+  }
+}
+
+@media (width >= 768px) {
+  .page-feedback .page-feedback-header {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+    max-width: 720px;
+  }
+
+  .page-feedback .page-feedback-actions,
+  .page-feedback .page-feedback-thanks {
+    order: 0;
+  }
+
+  .page-feedback .page-feedback-result {
+    margin-inline-start: auto;
+  }
+}
+
+@media (width >= 992px) {
+  .page-feedback .page-feedback-header {
+    max-width: 960px;
+  }
+}
+
+@media (width >= 1200px) {
+  .page-feedback .page-feedback-header {
+    max-width: 1140px;
+  }
+}
+
+@media (width >= 1400px) {
+  .page-feedback .page-feedback-header {
+    max-width: var(--content-max-width);
+  }
+}

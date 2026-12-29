@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/about/e-participation/co-creation/initiatives/initiatives/access-program/",
+  "path": "en/about/e-participation/co-creation/initiatives/initiatives/access-program",
+  "timestamp": "2026-12-29T10:47:51.309Z",
+  "title": "Wusool Program Initiative | Human Resources Development Fund",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "page-feedback",
+    "detail-summary"
+  ],
+  "importScript": "35a070b49595"
+}

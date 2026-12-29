@@ -1,0 +1,103 @@
+/* columns-intro: brand logo beside an intro paragraph (source .about .row.g-5.px-0.mb-5) */
+
+/* source row: Bootstrap g-5 gutters (48px) with mb-5 (48px) below */
+.columns-intro {
+  color: var(--text-color);
+  margin: -48px -12px 48px;
+}
+
+.columns-intro .columns-intro-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.columns-intro .columns-intro-row > div {
+  box-sizing: border-box;
+  flex: 0 0 100%;
+  max-width: 100%;
+  margin-block-start: 48px;
+  padding-inline: 12px;
+}
+
+.columns-intro .columns-intro-media img {
+  display: block;
+  width: 50%;
+  height: auto;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+.columns-intro .columns-intro-text {
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.columns-intro .columns-intro-text p {
+  margin: 0;
+  font-family: var(--body-font-medium);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--brand-green);
+}
+
+@media (width >= 900px) {
+  /* full g-5 gutters only where the 12px container padding leaves room */
+  .columns-intro {
+    margin-inline: -24px;
+  }
+
+  .columns-intro .columns-intro-row > div {
+    padding-inline: 24px;
+  }
+
+  .columns-intro .columns-intro-row > .columns-intro-media {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  .columns-intro .columns-intro-row > .columns-intro-text {
+    flex: 0 0 66.6667%;
+    max-width: 66.6667%;
+    text-align: start;
+  }
+
+  .columns-intro .columns-intro-media img {
+    width: 100%;
+  }
+
+  .columns-intro .columns-intro-text p {
+    max-width: 720px;
+    font-size: 21px;
+    line-height: 31.5px;
+  }
+}
+
+@media (width >= 1200px) {
+  .columns-intro .columns-intro-row > .columns-intro-media {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+
+  .columns-intro .columns-intro-row > .columns-intro-text {
+    flex: 0 0 75%;
+    max-width: 75%;
+  }
+}
+
+/* English source (/en/): the intro reads as body copy (16px/24px Regular, dark, start-aligned,
+   full column width); the Arabic source keeps the 21px Medium green statement above. */
+.columns-intro:lang(en) .columns-intro-text {
+  text-align: start;
+}
+
+.columns-intro:lang(en) .columns-intro-text p {
+  max-width: none;
+  margin-block-end: 16px;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+}

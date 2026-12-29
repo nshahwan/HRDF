@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/other/nine-tenths-program/forsah-tender-submissions/",
+  "path": "en/products-and-services/programs/establishments/other/nine-tenths-program/forsah-tender-submissions",
+  "timestamp": "2026-12-29T10:50:05.779Z",
+  "title": "Apply for A Tender | HRDF",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

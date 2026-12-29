@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/visitor-permission/",
+  "path": "en/visitor-permission",
+  "timestamp": "2026-12-29T10:57:57.965Z",
+  "title": "Visitor Permission – Human Resources Development Fund - Goal",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback"
+  ],
+  "importScript": "35a070b49595"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/training/cooperative-training/apply/",
+  "path": "en/products-and-services/programs/individuals/training/cooperative-training/apply",
+  "timestamp": "2026-12-29T13:20:07.062Z",
+  "title": "Apply for Cooperative Training | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

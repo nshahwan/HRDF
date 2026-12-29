@@ -1,0 +1,33 @@
+{
+  "variantName": "cards-listing",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "list + link",
+    "purpose": "Grid of product/service cards with icon, title, tag chips and Details link"
+  },
+  "contentPattern": {
+    "structure": "One row per card: [icon image | title heading, tag list (bulleted list), Details link paragraph]"
+  },
+  "options": [
+    {
+      "class": "bordered",
+      "label": "Bordered"
+    }
+  ],
+  "memberVariantIds": [
+    "v_7011f7488d6b",
+    "v_b16e722acb3c",
+    "v_e653925846a6",
+    "v_b16e722acb3c-1",
+    "v_b16e722acb3c-2"
+  ],
+  "usage": "Product and service listing pages.",
+  "reuseGuidance": "Add `bordered` for outlined service cards. Section heading above stays default content.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/about/e-participation/co-creation/initiatives/initiatives/creative-ideas/",
+  "path": "en/about/e-participation/co-creation/initiatives/initiatives/creative-ideas",
+  "timestamp": "2026-12-29T10:47:56.191Z",
+  "title": "Initiative to Develop the Fund’s Website | Human Resources Development Fund",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "page-feedback",
+    "detail-summary"
+  ],
+  "importScript": "35a070b49595"
+}

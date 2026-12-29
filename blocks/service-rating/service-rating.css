@@ -1,0 +1,455 @@
+/*
+ * service-rating: source "rating-section" bar — full-width white band with a 2px green
+ * top rule; its content sits in the site container (Bootstrap 540/720/960/1140/1320px).
+ */
+main > .section > .service-rating-wrapper {
+  max-width: 100%;
+  padding: 0;
+}
+
+.service-rating {
+  --service-rating-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 2 20 19.27'%3E%3Cpath d='M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z'/%3E%3C/svg%3E");
+  --service-rating-fill-dir: to right;
+
+  border-top: 2px solid var(--brand-green);
+  padding: 24px 0;
+  background-color: #fff;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+[dir='rtl'] .service-rating {
+  --service-rating-fill-dir: to left;
+}
+
+.service-rating > div {
+  box-sizing: border-box;
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+  padding-inline: var(--content-gutter);
+}
+
+/* header: summary (text, stars, count) and the rate button */
+.service-rating .service-rating-header {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.service-rating .service-rating-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 8px 24px;
+}
+
+.service-rating .service-rating-text {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-weight: 400;
+  font-size: var(--body-font-size-m);
+  line-height: 27.2px;
+}
+
+.service-rating .service-rating-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.service-rating .service-rating-count {
+  font-size: var(--body-font-size-s);
+  line-height: 21px;
+  color: #6c737f;
+}
+
+/* average stars: --rating-percent fills from the inline start (mirrors in RTL) */
+.service-rating .service-rating-stars {
+  --rating-percent: 0%;
+
+  display: inline-block;
+  flex-shrink: 0;
+  line-height: 27px;
+  letter-spacing: 4px;
+  background: linear-gradient(var(--service-rating-fill-dir), var(--brand-green) var(--rating-percent), var(--brand-gray-200) var(--rating-percent));
+  background-clip: text;
+  color: transparent;
+}
+
+@supports (mask-size: 20% 100%) {
+  .service-rating .service-rating-stars {
+    width: 168px;
+    height: 27px;
+    font-size: 0;
+    background-clip: border-box;
+    mask: var(--service-rating-star) 0 0 / 20% 100% repeat-x;
+  }
+}
+
+/* "Rate this service" and "Send": source btn btn-primary */
+.service-rating .service-rating-toggle,
+.service-rating .service-rating-submit {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  gap: 8px;
+  min-height: 40px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-s);
+  outline: 0;
+  padding: 0 16px;
+  background-color: var(--brand-green);
+  color: #fff;
+  font-family: var(--body-font-medium);
+  font-size: var(--body-font-size-m);
+  font-weight: 400;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.service-rating .service-rating-toggle:hover,
+.service-rating .service-rating-submit:hover {
+  border-color: var(--brand-green-dark);
+  background-color: var(--brand-green-dark);
+}
+
+.service-rating .service-rating-toggle:focus-visible,
+.service-rating .service-rating-submit:focus-visible {
+  border-color: #14573a;
+  outline: 2px solid var(--text-color);
+  outline-offset: 2px;
+  background-color: #14573a;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+.service-rating .service-rating-thanks {
+  margin: 0;
+  align-self: flex-start;
+}
+
+/* rating panel (source "rating-card" in a Bootstrap collapse), no border.
+ * Mobile stacks: close, intro, question + stars, comment, legal, submit.
+ * >=768px (source col-md): intro (3/4) | close, question | comment, legal | submit. */
+.service-rating .service-rating-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  column-gap: 24px;
+  margin: 0;
+}
+
+.service-rating .service-rating-panel-intro {
+  margin-block-end: 16px;
+}
+
+.service-rating .service-rating-panel-intro :is(h2, h3) {
+  margin: 0 0 8px;
+  outline: 0;
+  font-family: var(--body-font-semibold);
+  font-size: var(--body-font-size-m);
+  line-height: 27.2px;
+  color: var(--text-color);
+}
+
+.service-rating .service-rating-panel-intro p {
+  margin: 0 0 16px;
+  font-size: var(--body-font-size-s);
+  line-height: 21px;
+  color: var(--text-color);
+}
+
+/* "إغلاق / Close": source btn btn-light — transparent until hover, close-circle icon after the text */
+.service-rating .service-rating-close {
+  --service-rating-close-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='10.4'/%3E%3Cpath d='m8.8 8.8 6.4 6.4m0-6.4-6.4 6.4'/%3E%3C/svg%3E");
+
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: end;
+  order: -1;
+  gap: 8px;
+  min-height: 40px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-s);
+  padding: 7px 12px;
+  background-color: transparent;
+  color: #000;
+  font-family: var(--body-font-medium);
+  font-size: var(--body-font-size-m);
+  font-weight: 400;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.service-rating .service-rating-close:hover,
+.service-rating .service-rating-close:focus-visible {
+  border-color: var(--brand-gray-200);
+  background-color: var(--brand-gray-200);
+}
+
+.service-rating .service-rating-close-icon {
+  flex-shrink: 0;
+  width: 21.5px;
+  height: 21.5px;
+  background: var(--service-rating-close-icon) center / contain no-repeat;
+}
+
+.service-rating .service-rating-question-title {
+  margin: 0 0 8px;
+  font-family: var(--body-font-semibold);
+  font-size: var(--body-font-size-m);
+  line-height: 27.2px;
+  color: var(--text-color);
+}
+
+.service-rating .service-rating-question-hint {
+  margin: 0 0 16px;
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+/* rating input: half-star steps (source data-rating 0.5 … 5) in reading order;
+ * a half and the ones before it fill on hover/check */
+.service-rating .service-rating-input {
+  --service-rating-half-a: 2.8px;
+  --service-rating-half-b: -14px;
+
+  display: flex;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+[dir='rtl'] .service-rating .service-rating-input {
+  --service-rating-half-a: -14px;
+  --service-rating-half-b: 2.8px;
+}
+
+.service-rating .service-rating-input legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.service-rating .service-rating-input input {
+  position: absolute;
+  opacity: 0;
+}
+
+/* each label is one half of a 28px star: --half-a is the inline-start half, --half-b the end half */
+.service-rating .service-rating-input label {
+  --service-rating-star-color: var(--brand-gray-200);
+
+  width: 16.8px;
+  height: 27px;
+  background-color: var(--service-rating-star-color);
+  mask: var(--service-rating-star) var(--service-rating-half-a) 0 / 28px 27px no-repeat;
+  cursor: pointer;
+}
+
+.service-rating .service-rating-input label.service-rating-half-b {
+  mask-position: var(--service-rating-half-b) 0;
+}
+
+.service-rating .service-rating-input input:checked + label,
+.service-rating .service-rating-input:has(input:checked) label,
+.service-rating .service-rating-input:has(label:hover) label {
+  --service-rating-star-color: var(--brand-green);
+}
+
+.service-rating .service-rating-input label:hover ~ label {
+  --service-rating-star-color: var(--brand-gray-200);
+}
+
+.service-rating .service-rating-input:not(:has(label:hover)) input:checked + label ~ label {
+  --service-rating-star-color: var(--brand-gray-200);
+}
+
+/* the mask clips a star's outline, so mark keyboard focus on the star row */
+.service-rating .service-rating-input:has(input:focus-visible) {
+  outline: 2px solid var(--text-color);
+  outline-offset: 2px;
+}
+
+/* comment: source label.form-label.required ("*" in red) above textarea.form-control */
+.service-rating .service-rating-comment-label {
+  display: inline-block;
+  margin-block-end: 8px;
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+.service-rating .service-rating-comment-label::after {
+  content: "*";
+  color: #b42318;
+}
+
+.service-rating .service-rating-comment textarea {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  height: 110px;
+  margin: 0;
+  border: 1px solid #9da4ae;
+  border-radius: var(--radius-s);
+  padding: 8px 16px 12px;
+  background-color: #fff;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+.service-rating .service-rating-legal {
+  margin-block-start: 40px;
+}
+
+.service-rating .service-rating-legal p {
+  margin: 0;
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+.service-rating .service-rating-legal a:any-link {
+  color: var(--brand-green);
+  text-decoration: none;
+}
+
+.service-rating .service-rating-form .service-rating-submit {
+  justify-self: start;
+  margin-block-start: 16px;
+}
+
+.service-rating .service-rating-header [hidden],
+.service-rating .service-rating-panel[hidden] {
+  display: none;
+}
+
+/* the open panel replaces the summary header (source: max-height/opacity, 0.3s ease-in-out) */
+.service-rating.is-open .service-rating-header {
+  height: 0;
+  overflow: clip;
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* motion: button colours (0.3s ease-in-out), star hover, header + panel collapse (Bootstrap 0.35s ease) */
+@media (prefers-reduced-motion: no-preference) {
+  .service-rating {
+    interpolate-size: allow-keywords;
+  }
+
+  .service-rating .service-rating-toggle,
+  .service-rating .service-rating-submit,
+  .service-rating .service-rating-close {
+    /* inherited visibility must not lag, or focus cannot return to the toggle */
+    transition: all 0.3s ease-in-out, visibility 0s;
+  }
+
+  .service-rating .service-rating-input label {
+    transition: background-color 0.3s ease-in-out;
+  }
+
+  /* visibility returns at once on close so focus can go back to the toggle */
+  .service-rating .service-rating-header {
+    transition: height 0.3s ease-in-out, opacity 0.3s ease-in-out, visibility 0s;
+  }
+
+  .service-rating.is-open .service-rating-header {
+    transition-duration: 0.3s;
+  }
+
+  .service-rating .service-rating-panel {
+    overflow: clip;
+    transition: height 0.35s ease, display 0.35s allow-discrete;
+  }
+
+  .service-rating .service-rating-panel[hidden] {
+    height: 0;
+  }
+
+  @starting-style {
+    .service-rating .service-rating-panel {
+      height: 0;
+    }
+  }
+}
+
+@media (width >= 576px) {
+  .service-rating > div {
+    max-width: 540px;
+  }
+}
+
+@media (width >= 768px) {
+  .service-rating > div {
+    max-width: 720px;
+  }
+
+  .service-rating .service-rating-header {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .service-rating .service-rating-summary {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .service-rating .service-rating-toggle,
+  .service-rating .service-rating-thanks {
+    margin-inline-start: auto;
+  }
+
+  .service-rating .service-rating-form {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .service-rating .service-rating-panel-intro {
+    grid-column: span 3;
+  }
+
+  .service-rating .service-rating-close {
+    align-self: center;
+    order: 0;
+    margin-block-end: 16px;
+  }
+
+  .service-rating .service-rating-form > :is(.service-rating-question, .service-rating-comment, .service-rating-input, .service-rating-legal) {
+    grid-column: span 2;
+  }
+
+  .service-rating .service-rating-form .service-rating-submit {
+    grid-column: span 2;
+    justify-self: end;
+    margin-block-start: 40px;
+  }
+}
+
+@media (width >= 992px) {
+  .service-rating > div {
+    max-width: 960px;
+  }
+}
+
+@media (width >= 1200px) {
+  .service-rating > div {
+    max-width: 1140px;
+  }
+}
+
+@media (width >= 1400px) {
+  .service-rating > div {
+    max-width: var(--content-max-width);
+  }
+}

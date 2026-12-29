@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/training/institutions-for-strategic-partnership/",
+  "path": "products-and-services/programs/individuals/training/institutions-for-strategic-partnership",
+  "timestamp": "2026-12-29T11:07:04.144Z",
+  "title": "معاهد الشراكات الاستراتيجية - أفراد | صندوق تنمية الموارد البشرية - هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "tabs-product",
+    "service-rating",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

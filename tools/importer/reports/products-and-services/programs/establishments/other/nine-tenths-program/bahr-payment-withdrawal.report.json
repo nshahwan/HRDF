@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/establishments/other/nine-tenths-program/bahr-payment-withdrawal/",
+  "path": "products-and-services/programs/establishments/other/nine-tenths-program/bahr-payment-withdrawal",
+  "timestamp": "2026-12-29T13:22:18.939Z",
+  "title": "Bahr payment withdrawal",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

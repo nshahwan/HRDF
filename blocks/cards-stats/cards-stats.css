@@ -1,0 +1,102 @@
+/* cards-stats: statistics tiles (source #OpenDataStatistics .statistics-slider) */
+.cards-stats ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+
+  /* source .data-wrapper py-5 (48px) + empty pagination footer (40px + 16px) */
+  padding: 48px 0 104px;
+  list-style: none;
+}
+
+.cards-stats .cards-stats-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  box-sizing: border-box;
+  padding: 16px 25px 25px;
+  border-radius: 16px;
+  background-color: #fff;
+  color: var(--text-color);
+}
+
+.cards-stats .cards-stats-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-block-end: 24px;
+}
+
+.cards-stats .cards-stats-icon picture {
+  display: contents;
+}
+
+.cards-stats .cards-stats-icon img,
+.cards-stats .cards-stats-icon .icon {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.cards-stats .cards-stats-value {
+  position: relative;
+  margin: 0;
+  color: #14573a;
+  font-family: var(--body-font-family);
+  font-size: 48px;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cards-stats .cards-stats-label {
+  display: -webkit-box;
+  overflow: hidden;
+  width: 180px;
+  max-width: 100%;
+  margin: 0;
+  color: var(--brand-slate-dark);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  line-height: var(--content-line-height);
+  text-align: center;
+  text-overflow: ellipsis;
+  overflow-wrap: break-word;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* count-up: authored value stays in the accessibility tree, the moving copy is aria-hidden */
+.cards-stats .cards-stats-value.is-counting {
+  color: transparent;
+}
+
+.cards-stats .cards-stats-count {
+  position: absolute;
+  inset: 0;
+  color: #14573a;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .cards-stats .cards-stats-value.is-counting {
+    color: #14573a;
+  }
+
+  .cards-stats .cards-stats-count {
+    display: none;
+  }
+}
+
+@media (width >= 1200px) {
+  .cards-stats ul {
+    justify-content: space-between;
+  }
+}

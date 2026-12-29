@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/training/professional-experience/apply/",
+  "path": "en/products-and-services/programs/individuals/training/professional-experience/apply",
+  "timestamp": "2026-12-29T13:21:19.219Z",
+  "title": "Apply for Professional Experience | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

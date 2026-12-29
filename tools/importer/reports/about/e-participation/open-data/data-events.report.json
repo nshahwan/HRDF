@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/about/e-participation/open-data/data-events/",
+  "path": "about/e-participation/open-data/data-events",
+  "timestamp": "2026-12-29T10:47:40.284Z",
+  "title": "أحداث البيانات | صندوق تنمية الموارد البشرية",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback"
+  ],
+  "importScript": "35a070b49595"
+}

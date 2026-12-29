@@ -1,0 +1,550 @@
+/*
+ * service-detail: e-service body — main column (title, tags, description, tabs, video) plus a
+ * facts card. Values from the source's computed styles (Bootstrap col-lg-8 / col-lg-4, 24px gutter).
+ */
+.service-detail {
+  display: flex;
+  flex-direction: column;
+  margin-block-end: 48px;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+.service-detail p,
+.service-detail li {
+  line-height: 24px;
+}
+
+.service-detail .service-detail-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding-block-start: 24px;
+}
+
+/* title row: title and "Get the Service" share one row, the button wraps under it when narrow */
+.service-detail .service-detail-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+  margin-block-end: 16px;
+}
+
+.service-detail .service-detail-header h1,
+.service-detail .service-detail-header h2 {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-xxl);
+  line-height: 51px;
+}
+
+.service-detail .service-detail-header .service-detail-cta {
+  margin: 0;
+  margin-inline-start: auto;
+}
+
+.service-detail .service-detail-intro p {
+  margin: 0 0 16px;
+}
+
+/* tags */
+.service-detail .service-detail-intro ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.service-detail .service-detail-intro ul li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 6px;
+  border: 1px solid var(--brand-gray-200);
+  border-radius: var(--radius-s);
+  background-color: var(--brand-gray-50);
+  color: var(--brand-slate-dark);
+  font-family: var(--body-font-medium);
+  font-size: var(--body-font-size-xs);
+  line-height: 18px;
+}
+
+/* the second tag is the product pillar, highlighted on the source */
+.service-detail .service-detail-intro ul li:nth-child(2) {
+  border-color: rgb(171 239 198);
+  background-color: rgb(236 253 243);
+  color: rgb(8 93 58);
+}
+
+/* tabs */
+.service-detail .service-detail-tabs {
+  margin-block-start: 34px;
+}
+
+.service-detail .service-detail-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 16px;
+  margin-block-end: 24px;
+  border-block-end: 3px solid var(--brand-gray-300);
+}
+
+.service-detail .service-detail-tab {
+  position: relative;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 8px 10px 12px;
+  border: 0;
+  border-radius: 6px 6px 0 0;
+  background: transparent;
+  color: var(--brand-slate);
+  font-family: var(--body-font-medium);
+  font-size: var(--body-font-size-s);
+  text-align: start;
+  font-weight: 400;
+  line-height: 21px;
+  cursor: pointer;
+  transition: color var(--transition-base), background-color var(--transition-base);
+}
+
+.service-detail .service-detail-tab::after {
+  position: absolute;
+  inset-inline: 10px;
+  inset-block-end: -2px;
+  height: 3px;
+  background-color: currentcolor;
+  content: '';
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.service-detail .service-detail-tab:hover {
+  background-color: var(--brand-gray-100);
+  color: var(--text-color);
+}
+
+.service-detail .service-detail-tab:hover::after {
+  opacity: 1;
+}
+
+.service-detail .service-detail-tab[aria-selected='true'] {
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+}
+
+.service-detail .service-detail-tab[aria-selected='true']::after {
+  background-color: var(--brand-green);
+  opacity: 1;
+}
+
+.service-detail .service-detail-tab:focus-visible {
+  outline: 0;
+  box-shadow: 0 0 0 2px var(--text-color);
+}
+
+.service-detail .service-detail-panel[aria-hidden='true'] {
+  display: none;
+}
+
+.service-detail .service-detail-panel ol,
+.service-detail .service-detail-panel ul {
+  margin: 0 0 16px;
+  padding-inline-start: 32px;
+}
+
+.service-detail .service-detail-panel > :last-child,
+.service-detail .service-detail-panel > .prosemirror-editor:last-child > * {
+  margin-block-end: 0;
+}
+
+/* FAQ accordion (source .accordion: rule under every item, 16px 20px question buttons) */
+.service-detail .service-detail-faq {
+  margin-block-end: 24px;
+}
+
+.service-detail .service-detail-faq:last-child {
+  margin-block-end: 0;
+}
+
+.service-detail .service-detail-faq-item {
+  border-block-end: 1px solid var(--brand-gray-300);
+}
+
+.service-detail .service-detail-faq-heading {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.service-detail .service-detail-faq-button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 16px 20px;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--text-color);
+  font-family: var(--body-font-semibold);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27.2px;
+  text-align: start;
+  cursor: pointer;
+}
+
+/* chevron (16px, rotates when open) */
+.service-detail .service-detail-faq-button::after {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-inline-start: auto;
+  background-color: currentcolor;
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 8'%3E%3Cpath d='M1.5 1.5 6.5 6.4l5-4.9' fill='none' stroke='%23000' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.service-detail .service-detail-faq-button[aria-expanded='true']::after {
+  transform: rotate(180deg);
+}
+
+.service-detail .service-detail-faq-button:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 0;
+}
+
+.service-detail .service-detail-faq-animating {
+  overflow: hidden;
+}
+
+.service-detail .service-detail-faq-body {
+  padding: 16px;
+}
+
+.service-detail .service-detail-faq-body p {
+  margin: 0 0 16px;
+}
+
+@media (forced-colors: active) {
+  .service-detail .service-detail-faq-button::after {
+    background-color: CanvasText;
+    forced-color-adjust: none;
+  }
+}
+
+/* video: the source iframe keeps its 315px height at every width */
+.service-detail .service-detail-video {
+  position: relative;
+  width: 100%;
+  height: 315px;
+  margin-block-start: 16px;
+}
+
+/* inside a tab panel the source iframe follows a <br> line in its paragraph: 16px + 24px above */
+.service-detail .service-detail-panel .service-detail-video {
+  margin-block-start: 40px;
+}
+
+.service-detail .service-detail-video iframe,
+.service-detail .service-detail-video video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* facts card */
+.service-detail .service-detail-aside {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  margin: 97px 2px 2px;
+  padding: 37px 24px 40px;
+  border: 1px solid var(--brand-gray-300);
+  border-radius: 16px;
+  background-color: #fff;
+  color: var(--brand-slate-dark);
+}
+
+.service-detail .service-detail-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-detail .service-detail-aside > :first-child {
+  margin-block-start: 0;
+}
+
+.service-detail .service-detail-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.service-detail .service-detail-fact-icon {
+  flex: 0 0 24px;
+  margin-block-start: 3px;
+}
+
+.service-detail .service-detail-fact-icon img,
+.service-detail .service-detail-fact-icon .icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.service-detail .service-detail-fact-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.service-detail .service-detail-fact-content p,
+.service-detail .service-detail-aside-item p,
+.service-detail .service-detail-aside-item :is(h2, h3, h4, h5, h6) {
+  margin: 0;
+  line-height: 24px;
+}
+
+.service-detail .service-detail-fact-label,
+.service-detail .service-detail-aside-item :is(h2, h3, h4, h5, h6) {
+  color: var(--brand-slate-dark);
+  font-family: var(--heading-font-family);
+  font-size: var(--body-font-size-m);
+}
+
+/* section heading inside the card (e.g. "Contact Information") with the rule above it */
+.service-detail .service-detail-aside-item :is(h2, h3, h4, h5, h6) {
+  width: fit-content;
+}
+
+.service-detail .service-detail-aside-item:has(h2, h3, h4, h5, h6) {
+  margin-block-start: 47px;
+  padding-block-start: 21px;
+  border-block-start: 1px solid rgb(198 199 200);
+}
+
+/* download item spacing (source details-item: 20px bottom margin) */
+.service-detail .service-detail-aside-item:has(a picture) {
+  margin-block: 23px 20px;
+}
+
+/* links: text links are green; sidebar links add the external-link icon */
+.service-detail a:any-link:not(.button) {
+  color: var(--link-color);
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+
+.service-detail a:any-link:focus-visible {
+  box-shadow: 0 0 0 2px var(--text-color);
+}
+
+.service-detail .service-detail-fact-value a:any-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.service-detail .service-detail-fact-value a:any-link::after {
+  flex: 0 0 18px;
+  height: 18px;
+  background: url('../../icons/footer-external.svg') center / contain no-repeat;
+  content: '';
+}
+
+/* download button (source btn-outline-secondary) */
+.service-detail .service-detail-aside-item a:any-link:has(picture) {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--brand-gray-300);
+  border-radius: var(--radius-s);
+  background-color: transparent;
+  color: var(--text-color);
+  font-family: var(--body-font-medium);
+  text-align: center;
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+
+.service-detail a:any-link:not(.button):hover {
+  color: var(--link-hover-color);
+  text-decoration: underline;
+}
+
+.service-detail a:any-link:not(.button):focus-visible {
+  outline: auto 1px rgb(16 16 16);
+  color: rgb(136 216 173);
+  text-decoration: underline;
+}
+
+.service-detail .service-detail-aside-item a:any-link:has(picture):hover {
+  border-color: var(--brand-gray-200);
+  background-color: var(--brand-gray-100);
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.service-detail .service-detail-aside-item a:any-link:has(picture):focus-visible {
+  outline: 2px solid var(--text-color);
+  box-shadow: 0 0 0 2px #fff;
+}
+
+.service-detail .service-detail-aside-item a picture,
+.service-detail .service-detail-aside-item a img {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+/* mobile-app store badges (source hr + h6 + a.store-btn, 120x40 images) */
+.service-detail .service-detail-aside-item.service-detail-store {
+  margin-block: 24px 0;
+  padding-block-start: 24px;
+  border-block-start: 1px solid var(--brand-gray-300);
+}
+
+.service-detail .service-detail-aside-item.service-detail-store :is(h2, h3, h4, h5, h6) {
+  margin: 0 0 8px;
+  color: var(--brand-slate-dark);
+  font-family: var(--heading-font-family);
+  font-size: 16px;
+  line-height: 27px;
+}
+
+.service-detail .service-detail-aside-item.service-detail-store p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+}
+
+.service-detail .service-detail-aside-item.service-detail-store a:any-link:has(picture) {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.service-detail .service-detail-aside-item.service-detail-store a:any-link:has(picture):hover {
+  background: none;
+  opacity: 0.85;
+}
+
+.service-detail .service-detail-aside-item.service-detail-store a picture,
+.service-detail .service-detail-aside-item.service-detail-store a img {
+  width: 120px;
+  height: 40px;
+}
+
+/* "Get the Service" (global primary button) */
+main .service-detail a.button:any-link {
+  outline: 0;
+  text-align: center;
+  transition: all var(--transition-base);
+}
+
+main .service-detail a.button:any-link:focus-visible {
+  border-color: rgb(20 87 58);
+  background-color: rgb(20 87 58);
+  outline: 2px solid var(--text-color);
+  box-shadow: 0 0 0 2px #fff;
+}
+
+/* tab panel fade, FAQ height collapse and chevron rotation only when the user allows motion */
+@media (prefers-reduced-motion: no-preference) {
+  .service-detail .service-detail-panel[aria-hidden='false'] {
+    animation: service-detail-fade 0.15s linear;
+  }
+
+  .service-detail .service-detail-faq-button::after {
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .service-detail .service-detail-faq-panel {
+    transition: height 0.35s ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-detail *,
+  .service-detail *::before,
+  .service-detail *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@keyframes service-detail-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* desktop: Bootstrap col-lg-8 / col-lg-4 with a 24px gutter */
+@media (width >= 992px) {
+  .service-detail {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .service-detail .service-detail-main {
+    flex: 1 1 0;
+  }
+
+  .service-detail .service-detail-header {
+    flex-wrap: nowrap;
+  }
+
+  .service-detail .service-detail-aside {
+    flex: 0 0 calc((100% + 24px) / 3 - 28px);
+    margin-block-start: 2px;
+  }
+
+  .service-detail .service-detail-tablist {
+    justify-content: flex-start;
+    column-gap: 0;
+  }
+
+  .service-detail .service-detail-tab {
+    margin-block-end: -1px;
+    padding: 12px 16px;
+  }
+
+  .service-detail .service-detail-tab::after {
+    inset-inline: 16px;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/guidance/career-guidance-sobol/register-for-a-workshop/",
+  "path": "en/products-and-services/programs/individuals/guidance/career-guidance-sobol/register-for-a-workshop",
+  "timestamp": "2026-12-29T13:18:39.285Z",
+  "title": "Register a Workshop",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

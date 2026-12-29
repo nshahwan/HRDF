@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/other/nine-tenths-program/forsah-account-management/",
+  "path": "en/products-and-services/programs/establishments/other/nine-tenths-program/forsah-account-management",
+  "timestamp": "2026-12-29T10:49:44.527Z",
+  "title": "Add/Remove a Facility Commissioner on Forsah | HRDF",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

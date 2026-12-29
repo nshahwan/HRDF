@@ -1,0 +1,35 @@
+{
+  "variantName": "tabs-product",
+  "baseBlock": "tabs",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading + list + button + text",
+    "purpose": "Tabbed product information (eligibility, FAQ, other)"
+  },
+  "contentPattern": {
+    "structure": "Row 1 (optional, single cell): heading. Then one row per tab: [tab label | panel content or /fragments/ link]."
+  },
+  "options": [
+    {
+      "class": "alt",
+      "label": "Alt"
+    },
+    {
+      "class": "alt-2",
+      "label": "Alt 2"
+    }
+  ],
+  "memberVariantIds": [
+    "v_139e41932cf5",
+    "v_051db461d2e8",
+    "v_735c42170a74"
+  ],
+  "usage": "Product detail pages.",
+  "reuseGuidance": "`alt` / `alt-2` are the heading-less instances; structurally identical.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

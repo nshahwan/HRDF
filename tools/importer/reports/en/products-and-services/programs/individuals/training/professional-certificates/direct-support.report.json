@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/training/professional-certificates/direct-support/",
+  "path": "en/products-and-services/programs/individuals/training/professional-certificates/direct-support",
+  "timestamp": "2026-12-29T13:21:13.067Z",
+  "title": "Direct Support Request - Professional Certificate | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

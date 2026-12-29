@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/about/e-participation/open-data/data-events/",
+  "path": "en/about/e-participation/open-data/data-events",
+  "timestamp": "2026-12-29T10:48:28.795Z",
+  "title": "Data Event | Human Resources Development Fund",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback"
+  ],
+  "importScript": "35a070b49595"
+}

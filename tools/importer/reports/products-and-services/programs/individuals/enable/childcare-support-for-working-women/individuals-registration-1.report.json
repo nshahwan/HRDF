@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/enable/childcare-support-for-working-women/individuals-registration-1/",
+  "path": "products-and-services/programs/individuals/enable/childcare-support-for-working-women/individuals-registration-1",
+  "timestamp": "2026-12-29T13:24:41.568Z",
+  "title": "التسجيل في منتج ضيافة الاطفال |صندوق تنمية الموارد البشرية",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

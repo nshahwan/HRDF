@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/enable/employment-support/",
+  "path": "en/products-and-services/programs/establishments/enable/employment-support",
+  "timestamp": "2026-12-29T10:48:57.092Z",
+  "title": "Employment Support - Establishments | HRDF",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "tabs-product",
+    "service-rating"
+  ],
+  "importScript": "35a070b49595"
+}

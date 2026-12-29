@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/training/cooperative-training/",
+  "path": "en/products-and-services/programs/establishments/training/cooperative-training",
+  "timestamp": "2026-12-29T10:50:28.039Z",
+  "title": "Cooperative Training - Establishments | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "tabs-product",
+    "service-rating",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

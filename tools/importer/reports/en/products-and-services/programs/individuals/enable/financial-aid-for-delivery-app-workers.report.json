@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/enable/financial-aid-for-delivery-app-workers/",
+  "path": "en/products-and-services/programs/individuals/enable/financial-aid-for-delivery-app-workers",
+  "timestamp": "2026-12-29T10:52:51.267Z",
+  "title": "Orders Delivery Support | Human Resources Development Fund - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "cards-listing",
+    "tabs-product",
+    "service-rating"
+  ],
+  "importScript": "35a070b49595"
+}

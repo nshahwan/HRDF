@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/training/professional-experience/",
+  "path": "en/products-and-services/programs/establishments/training/professional-experience",
+  "timestamp": "2026-12-29T10:51:55.939Z",
+  "title": "Professional Experience - Establishments | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "tabs-product",
+    "service-rating",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

@@ -1,0 +1,91 @@
+/*
+ * columns-title-bar
+ * Source: .details-header — page H1 at the inline start, primary CTA
+ * ("btn btn-primary ms-auto") pushed to the inline end. Wraps below the
+ * title when the title fills the row (mobile).
+ */
+.columns-title-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 16px;
+  color: var(--text-color);
+}
+
+.columns-title-bar .columns-title-bar-title {
+  min-width: 0;
+}
+
+.columns-title-bar .columns-title-bar-title :is(h1, h2, h3, h4, h5, h6, p),
+.columns-title-bar .columns-title-bar-actions p {
+  margin: 0;
+}
+
+.columns-title-bar .columns-title-bar-title h1 {
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 51px;
+}
+
+.columns-title-bar .columns-title-bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+
+/* CTA: source primary button (the authored link is not auto-decorated) */
+main .columns-title-bar .columns-title-bar-actions a:any-link {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 40px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 0 16px;
+  background-color: var(--brand-green);
+  color: #fff;
+  font-family: var(--body-font-medium);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  outline: 0 none #fff;
+  box-shadow: none;
+  transition: all 0.3s ease-in-out;
+}
+
+main .columns-title-bar .columns-title-bar-actions a:any-link:hover {
+  border-color: var(--brand-green-dark);
+  background-color: var(--brand-green-dark);
+  color: #fff;
+  text-decoration: none;
+}
+
+main .columns-title-bar .columns-title-bar-actions a:any-link:focus-visible {
+  border-color: #14573a;
+  background-color: #14573a;
+  color: #fff;
+  text-decoration: none;
+  outline: 2px solid var(--text-color);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main .columns-title-bar .columns-title-bar-actions a:any-link {
+    transition: none;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/enable/childcare-support-for-working-women/registration-for-the-childcare-support-product/",
+  "path": "en/products-and-services/programs/establishments/enable/childcare-support-for-working-women/registration-for-the-childcare-support-product",
+  "timestamp": "2026-12-29T13:15:00.367Z",
+  "title": "Request Approval for Childcare Centers and Adding Services | Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

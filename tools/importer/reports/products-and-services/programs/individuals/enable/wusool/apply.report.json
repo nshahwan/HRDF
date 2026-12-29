@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/enable/wusool/apply/",
+  "path": "products-and-services/programs/individuals/enable/wusool/apply",
+  "timestamp": "2026-12-29T13:25:45.891Z",
+  "title": "الحصول على الخدمة في منتج دعم النقل - وصول | هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

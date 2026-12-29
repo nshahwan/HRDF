@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/other/jadarat/",
+  "path": "en/products-and-services/programs/individuals/other/jadarat",
+  "timestamp": "2026-12-29T10:54:36.698Z",
+  "title": "Jadarat - Individuals | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "tabs-product",
+    "service-rating"
+  ],
+  "importScript": "35a070b49595"
+}

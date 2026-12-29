@@ -1,0 +1,231 @@
+/*
+ * detail-summary
+ * Source: Bootstrap row (g-4) with a col-lg-8 description and a col-lg-4 facts card.
+ * Base styles: layout, description text, facts card.
+ * .green-dark: initiative colourway (divided facts, status/sector pills, dashed list).
+ * RTL-safe: logical properties only.
+ */
+.detail-summary {
+  display: flex;
+  flex-direction: column;
+  margin-block: -24px 24px;
+  margin-inline: -12px;
+  color: var(--text-color);
+}
+
+.detail-summary .detail-summary-main,
+.detail-summary .detail-summary-aside {
+  box-sizing: border-box;
+  min-width: 0;
+  margin-block-start: 24px;
+  padding-inline: 14px;
+}
+
+/* description column (source .card.py-5: 1px border-box + 48px block padding) */
+.detail-summary .detail-summary-main {
+  padding-block: 49px;
+}
+
+.detail-summary .detail-summary-main :is(p, ul, ol, h1, h2, h3, h4, h5, h6) {
+  margin-block: 0 16px;
+}
+
+.detail-summary .detail-summary-main p {
+  font-size: var(--body-font-size-m);
+  line-height: 24px;
+}
+
+.detail-summary a:any-link {
+  color: var(--link-color);
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+
+.detail-summary a:any-link:hover {
+  color: var(--link-hover-color);
+  text-decoration: underline;
+}
+
+.detail-summary a:any-link:focus-visible {
+  color: #88d8ad;
+  text-decoration: underline;
+  outline: 1px auto #101010;
+  box-shadow: 0 0 0 2px var(--text-color);
+}
+
+.detail-summary .detail-summary-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.detail-summary .detail-summary-tags li {
+  padding-block: 2px;
+  padding-inline: 6px;
+  border: 1px solid currentcolor;
+}
+
+/* facts card (source .card.with-radius) */
+.detail-summary .detail-summary-facts {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 24px;
+  list-style: none;
+  background-color: #fff;
+  border: 1px solid var(--brand-gray-300);
+  border-radius: 16px;
+}
+
+.detail-summary .detail-summary-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding-block: 16px 24px;
+}
+
+.detail-summary .detail-summary-fact-icon {
+  flex: 0 0 24px;
+}
+
+.detail-summary .detail-summary-fact-icon img,
+.detail-summary .detail-summary-fact-icon .icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.detail-summary .detail-summary-fact-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  line-height: 24px;
+}
+
+.detail-summary .detail-summary-fact-content p {
+  margin: 0;
+  line-height: inherit;
+}
+
+.detail-summary .detail-summary-fact-label {
+  font-family: var(--heading-font-family);
+  font-weight: 400;
+  color: var(--brand-slate-dark);
+}
+
+.detail-summary .detail-summary-fact-value ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.detail-summary .detail-summary-fact-value li {
+  position: relative;
+  font-family: var(--heading-font-family);
+  line-height: 24px;
+}
+
+/* date range: [date] — [date] */
+.detail-summary .detail-summary-fact-range .detail-summary-fact-content {
+  font-size: var(--body-font-size-s);
+  line-height: 21px;
+}
+
+.detail-summary .detail-summary-fact-range .detail-summary-fact-content:not(:has(p)),
+.detail-summary .detail-summary-fact-range .detail-summary-fact-content p {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.detail-summary .detail-summary-date-divider {
+  width: 8px;
+  height: 2px;
+  background-color: currentcolor;
+}
+
+/* green-dark: initiative colourway */
+.detail-summary.green-dark .detail-summary-fact:not(:last-child) {
+  border-block-end: 1px solid #ebebeb;
+}
+
+.detail-summary.green-dark .detail-summary-fact-value li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: -16px;
+  width: 8px;
+  height: 2px;
+  margin-block-start: -1px;
+  background-color: var(--brand-green);
+}
+
+/* pills (source .consulting-tags__item): sector value first, then the status badge */
+.detail-summary.green-dark .detail-summary-fact-value:not(:has(ul, p)),
+.detail-summary.green-dark .detail-summary-fact-value:not(:has(ul)) p {
+  margin-block-start: 8px;
+  padding-block: 4px 6px;
+  padding-inline: 16px;
+  font-size: var(--body-font-size-s);
+  line-height: 21px;
+  text-align: center;
+  color: rgb(111 179 134);
+  background-color: rgb(111 179 134 / 10%);
+  border-radius: 50px;
+}
+
+/* status pill ("finished"), sits at the inline end of the card */
+.detail-summary.green-dark .detail-summary-fact-single:not(.detail-summary-fact-range) {
+  justify-content: flex-end;
+  padding-block: 18px 21px;
+}
+
+.detail-summary.green-dark .detail-summary-fact-single:not(.detail-summary-fact-range) .detail-summary-fact-content:not(:has(p)),
+.detail-summary.green-dark .detail-summary-fact-single:not(.detail-summary-fact-range) .detail-summary-fact-content p {
+  padding-block: 4px 6px;
+  padding-inline: 16px;
+  font-size: var(--body-font-size-s);
+  line-height: 21px;
+  text-align: center;
+  color: rgb(128 130 133);
+  background-color: rgb(128 130 133 / 10%);
+  border-radius: 50px;
+}
+
+.detail-summary.green-dark .detail-summary-fact-range {
+  padding-block: 19px 41px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .detail-summary a:any-link {
+    transition: none;
+  }
+}
+
+@media (width >= 992px) {
+  .detail-summary {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .detail-summary .detail-summary-main {
+    flex: 0 0 66.6667%;
+  }
+
+  .detail-summary .detail-summary-aside {
+    flex: 0 0 33.3333%;
+  }
+
+  .detail-summary .detail-summary-fact-range .detail-summary-fact-content {
+    font-size: var(--body-font-size-m);
+    line-height: 24px;
+  }
+}

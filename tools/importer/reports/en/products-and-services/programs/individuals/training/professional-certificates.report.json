@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/training/professional-certificates/",
+  "path": "en/products-and-services/programs/individuals/training/professional-certificates",
+  "timestamp": "2026-12-29T10:57:34.943Z",
+  "title": "Professional Certifications | Human Resources Development Fund - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "tabs-product",
+    "service-rating",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

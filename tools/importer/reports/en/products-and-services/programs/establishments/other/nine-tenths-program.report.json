@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/other/nine-tenths-program/",
+  "path": "en/products-and-services/programs/establishments/other/nine-tenths-program",
+  "timestamp": "2026-12-29T11:10:14.865Z",
+  "title": "9/10ths - Establishments | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "tabs-product",
+    "service-rating",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

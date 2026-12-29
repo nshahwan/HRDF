@@ -1,0 +1,30 @@
+{
+  "variantName": "cards-icon-link",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + link",
+    "purpose": "Grid of shadowed tiles with icon, title, optional text and a CTA link"
+  },
+  "contentPattern": {
+    "structure": "One row per card: [icon image | title heading, optional description, CTA link paragraph]"
+  },
+  "options": [
+    {
+      "class": "light-2",
+      "label": "Light 2"
+    }
+  ],
+  "memberVariantIds": [
+    "v_ab42aab15105",
+    "v_6d0457e13714"
+  ],
+  "usage": "About landing pages (resource tiles) and homepage contact cards (light-2).",
+  "reuseGuidance": "Use for navigational tiles; use cards-listing when cards carry tag chips.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

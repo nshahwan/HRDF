@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/guidance/career-guidance-sobol/",
+  "path": "products-and-services/programs/individuals/guidance/career-guidance-sobol",
+  "timestamp": "2026-12-29T11:04:13.349Z",
+  "title": "التوجيه والإرشاد المهني | هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "tabs-product",
+    "service-rating"
+  ],
+  "importScript": "35a070b49595"
+}

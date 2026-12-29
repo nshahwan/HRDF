@@ -1,0 +1,11 @@
+{
+  "type": "da",
+  "sites": {
+    "hrdf": {
+      "previewOrg": "nshahwan",
+      "previewSite": "hrdf",
+      "contentHostUrl": "https://content.da.live/nshahwan/hrdf/",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+    }
+  }
+}

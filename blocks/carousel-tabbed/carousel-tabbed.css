@@ -1,0 +1,643 @@
+/*
+ * carousel-tabbed
+ * Base look: source "about-details" (programs): nav-tabs with a 3px rule, icon cards,
+ *   outline "View all" + pagination bullets.
+ * image-green-dark-light: source "media-center" (sits in a .section.green band):
+ *   segmented pill tabs, whole-card news links with an image zoom on hover.
+ */
+.carousel-tabbed {
+  position: relative;
+  isolation: isolate;
+  padding-block-start: 24px;
+  color: var(--text-color);
+}
+
+.carousel-tabbed .carousel-tabbed-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.carousel-tabbed .carousel-tabbed-background picture,
+.carousel-tabbed .carousel-tabbed-background img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* header: title + tabs */
+.carousel-tabbed .carousel-tabbed-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-block-end: 45px;
+}
+
+.carousel-tabbed .carousel-tabbed-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+  text-align: center;
+}
+
+.carousel-tabbed .carousel-tabbed-intro h2 {
+  margin: 0 0 16px;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 37.4px;
+  text-align: center;
+}
+
+.carousel-tabbed .carousel-tabbed-intro p {
+  margin: 0;
+}
+
+/* tabs: 3px gray rule under the list, 3px green bar under the active tab. The rule is a
+   background so the 2px padding keeps the focus ring visible inside the scroller. */
+.carousel-tabbed .carousel-tabbed-tabs {
+  display: flex;
+  max-width: calc(100% + 4px);
+  margin: -2px -2px 0;
+  padding: 2px 2px 3px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: linear-gradient(var(--brand-gray-300), var(--brand-gray-300)) no-repeat center bottom / calc(100% - 4px) 3px;
+}
+
+.carousel-tabbed .carousel-tabbed-tab {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 0 0 -1px;
+  padding: 12px 16px;
+  border: 0;
+  border-start-start-radius: 6px;
+  border-start-end-radius: 6px;
+  background-color: transparent;
+  color: var(--brand-slate);
+  font-family: var(--body-font-medium);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  text-align: start;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--transition-base), background-color var(--transition-base);
+}
+
+.carousel-tabbed .carousel-tabbed-tab::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: -2px;
+  height: 3px;
+  background-color: var(--brand-green);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.carousel-tabbed .carousel-tabbed-tab[aria-selected='true'] {
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+}
+
+.carousel-tabbed .carousel-tabbed-tab[aria-selected='true']::after {
+  opacity: 1;
+}
+
+main .carousel-tabbed .carousel-tabbed-tab:focus-visible {
+  outline: 0;
+  box-shadow: 0 0 0 2px var(--text-color);
+}
+
+.carousel-tabbed .carousel-tabbed-panel[aria-hidden='true'] {
+  display: none;
+}
+
+/* tab switch: the new panel shows at opacity 0 and fades in (source Bootstrap .fade, 150ms
+   wait + 150ms linear). The JS adds the entering class only on user switches. */
+.carousel-tabbed .carousel-tabbed-panel.carousel-tabbed-panel-entering {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .carousel-tabbed .carousel-tabbed-panel {
+    transition: opacity 0.15s linear 0.15s;
+  }
+}
+
+/* track: native scroll + snap; vertical padding keeps the card shadows unclipped */
+.carousel-tabbed .carousel-tabbed-track {
+  display: flex;
+  gap: 50px;
+  margin: -8px 0 -12px;
+  padding: 8px 0 12px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.carousel-tabbed .carousel-tabbed-track::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-tabbed .carousel-tabbed-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+/* icon cards (source "about-card") */
+.carousel-tabbed .carousel-tabbed-card {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 100%;
+  flex-direction: column;
+  align-items: center;
+  padding: 56px 16px 26px;
+  border-radius: 16px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px -2px rgb(16 24 40 / 10%);
+  text-align: start;
+  scroll-snap-align: start;
+}
+
+.carousel-tabbed .carousel-tabbed-card-image {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-block-end: 25px;
+  border-radius: 50%;
+  background-color: #f3fcf6;
+}
+
+.carousel-tabbed .carousel-tabbed-card-image img {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: fill;
+}
+
+.carousel-tabbed .carousel-tabbed-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: inherit;
+  width: 100%;
+}
+
+.carousel-tabbed .carousel-tabbed-card-body h3 {
+  margin: 0;
+  color: var(--brand-slate-dark);
+  font-family: var(--heading-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.carousel-tabbed .carousel-tabbed-card-body p {
+  display: -webkit-box;
+  align-self: stretch;
+  margin: 0 0 16px;
+  overflow: hidden;
+  color: var(--brand-slate-dark);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 27.2px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.carousel-tabbed .carousel-tabbed-card-body p.carousel-tabbed-card-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto 0 0;
+  padding-block-start: 31px;
+  overflow: visible;
+}
+
+main .carousel-tabbed .carousel-tabbed-card-cta a.button:any-link {
+  text-align: center;
+}
+
+/* dots + View all */
+.carousel-tabbed .carousel-tabbed-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-block-start: 40px;
+  padding-block-end: 40px;
+}
+
+.carousel-tabbed .carousel-tabbed-view-all {
+  flex: none;
+  margin: 0;
+}
+
+main .carousel-tabbed .carousel-tabbed-view-all a:any-link {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--brand-gray-300);
+  border-radius: var(--radius-s);
+  background-color: transparent;
+  color: var(--text-color);
+  font-family: var(--body-font-medium);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+
+/* source .btn-outline-secondary:hover */
+main .carousel-tabbed .carousel-tabbed-view-all a:any-link:hover {
+  border-color: var(--brand-gray-200);
+  background-color: var(--brand-gray-100);
+  color: var(--text-color);
+}
+
+.carousel-tabbed .carousel-tabbed-dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin-inline-start: auto;
+}
+
+.carousel-tabbed .carousel-tabbed-dots[hidden],
+.carousel-tabbed .carousel-tabbed-dots-locked,
+.carousel-tabbed .carousel-tabbed-dot[hidden] {
+  display: none;
+}
+
+.carousel-tabbed .carousel-tabbed-dot {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin: 0 6px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--brand-gray-200);
+  cursor: pointer;
+}
+
+.carousel-tabbed .carousel-tabbed-dot[aria-current='true'] {
+  background-color: var(--brand-green);
+}
+
+@media (width >= 600px) {
+  .carousel-tabbed .carousel-tabbed-card {
+    flex-basis: calc((100% - 50px) / 2);
+  }
+}
+
+@media (width >= 900px) {
+  .carousel-tabbed .carousel-tabbed-header {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-block-end: 36px;
+  }
+
+  .carousel-tabbed .carousel-tabbed-intro {
+    align-items: flex-start;
+  }
+
+  .carousel-tabbed .carousel-tabbed-intro h2 {
+    margin: 3px 0 0;
+    font-size: 32px;
+    line-height: 54.4px;
+  }
+
+  .carousel-tabbed .carousel-tabbed-card {
+    flex-basis: calc((100% - 100px) / 3);
+    align-items: flex-start;
+    padding: 40px 16px 28px;
+  }
+
+  .carousel-tabbed .carousel-tabbed-card-body {
+    align-items: stretch;
+  }
+
+  .carousel-tabbed .carousel-tabbed-card-image {
+    margin-block-end: 24px;
+  }
+
+  .carousel-tabbed .carousel-tabbed-card-body p.carousel-tabbed-card-cta {
+    align-items: flex-start;
+    padding-block-start: 47px;
+  }
+
+  .carousel-tabbed .carousel-tabbed-footer {
+    margin-block-start: 38px;
+  }
+}
+
+/* ---------- image-green-dark-light (media center) ---------- */
+.carousel-tabbed.image-green-dark-light {
+  padding-block-start: 0;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-header {
+  gap: 16px;
+  margin-block-end: 32px;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-intro h2 {
+  margin: 0 0 8px;
+  color: #fff;
+  text-align: start;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-intro p {
+  margin: 8px 0;
+  color: rgb(255 255 255 / 80%);
+  font-family: var(--body-font-medium);
+  font-size: 16px;
+  line-height: 24px;
+  text-align: justify;
+}
+
+/* segmented pill tabs */
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-tabs {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  background: none;
+}
+
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-tab {
+  flex: 0 1 auto;
+  margin: 0;
+  padding: 8px 24px;
+  border: 1px solid var(--brand-gray-200);
+  border-radius: 0;
+  background-color: var(--brand-gray-100);
+  color: var(--brand-slate);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  white-space: normal;
+  transition: all var(--transition-base);
+}
+
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-tab:first-child {
+  border-start-start-radius: 8px;
+  border-end-start-radius: 8px;
+}
+
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-tab:last-child {
+  border-start-end-radius: 8px;
+  border-end-end-radius: 8px;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-tab::after {
+  content: none;
+}
+
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-tab[aria-selected='true'] {
+  border-color: var(--text-color);
+  background-color: var(--text-color);
+  color: #fff;
+  font-family: var(--body-font-family);
+}
+
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-tab:focus-visible {
+  border-color: #fff;
+}
+
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-tab:not([aria-selected='true']):focus-visible {
+  background-color: var(--brand-gray-200);
+}
+
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-tab:not([aria-selected='true']):hover {
+  border-color: var(--brand-gray-300);
+  background-color: var(--brand-gray-200);
+  color: var(--text-color);
+}
+
+/* base look, source .nav-link:hover: grey fill and dark text on inactive tabs */
+main .carousel-tabbed:not(.image-green-dark-light) .carousel-tabbed-tab:not([aria-selected='true']):hover {
+  background-color: var(--brand-gray-100);
+  color: var(--text-color);
+}
+
+/* news cards: the li is a slot, the link is the card */
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-track {
+  gap: 24px;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card {
+  display: flex;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  text-align: start;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-link {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 514px;
+  margin-block-end: 20px;
+  padding: 16px;
+  border: 1px solid rgb(255 255 255 / 0%);
+  border-radius: 16px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px -2px rgb(16 24 40 / 10%);
+  color: var(--link-color);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-link:hover {
+  color: var(--link-color);
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 260px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: none;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-link:hover .carousel-tabbed-card-image img {
+  transform: scale(1.12);
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-body {
+  align-items: flex-start;
+  padding-block-start: 28px;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-body p {
+  display: block;
+  margin: 0 0 7px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-body h3 {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 21.5px;
+  line-height: 1.75;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-body p.carousel-tabbed-card-cta {
+  display: flex;
+  align-items: flex-start;
+  margin: auto 0 0;
+  padding-block-start: 16px;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-cta-label {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-s);
+  background-color: var(--brand-green);
+  color: #fff;
+  font-family: var(--body-font-medium);
+  font-size: 16px;
+  line-height: 24px;
+  white-space: nowrap;
+  transition: all var(--transition-base);
+}
+
+/* source .btn-primary:hover, on the label itself */
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-card-cta-label:hover {
+  border-color: var(--brand-green-dark);
+  background-color: var(--brand-green-dark);
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-footer {
+  padding-block-end: 16px;
+}
+
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-view-all a:any-link {
+  height: 40px;
+  padding: 8px 24px 10px;
+  border: 0;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 40%);
+  color: #fff;
+}
+
+/* source .btn-outline-primary:hover */
+main .carousel-tabbed.image-green-dark-light .carousel-tabbed-view-all a:any-link:hover {
+  background-color: rgb(255 255 255 / 20%);
+  color: #fff;
+}
+
+.carousel-tabbed.image-green-dark-light .carousel-tabbed-dot[aria-current='true'] {
+  background-color: var(--brand-green-light);
+}
+
+main .carousel-tabbed.image-green-dark-light :is(a, button):focus-visible {
+  outline-color: #fff;
+}
+
+@media (width >= 600px) {
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-card {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+}
+
+@media (width >= 900px) {
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-header {
+    margin-block-end: 32px;
+  }
+
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-intro h2 {
+    margin: 0 0 8px;
+    font-size: 35px;
+    line-height: 59.5px;
+  }
+
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-intro p {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-card {
+    flex-basis: calc((100% - 48px) / 3);
+  }
+
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-card-link {
+    min-height: 520px;
+  }
+
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-card-body p {
+    font-size: 20px;
+  }
+
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-card-body h3 {
+    font-size: 18px;
+  }
+
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-footer {
+    margin-block-start: 40px;
+  }
+}
+
+/* reduced motion: instant state changes, no image zoom */
+@media (prefers-reduced-motion: reduce) {
+  .carousel-tabbed .carousel-tabbed-track {
+    scroll-behavior: auto;
+  }
+
+  .carousel-tabbed .carousel-tabbed-tab,
+  main .carousel-tabbed.image-green-dark-light .carousel-tabbed-tab,
+  main .carousel-tabbed a.button:any-link,
+  main .carousel-tabbed .carousel-tabbed-view-all a:any-link,
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-card-cta-label,
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-card-image img {
+    transition: none;
+  }
+
+  .carousel-tabbed.image-green-dark-light .carousel-tabbed-card-link:hover .carousel-tabbed-card-image img {
+    transform: none;
+  }
+}

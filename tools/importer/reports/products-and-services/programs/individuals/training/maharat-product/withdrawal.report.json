@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/training/maharat-product/withdrawal/",
+  "path": "products-and-services/programs/individuals/training/maharat-product/withdrawal",
+  "timestamp": "2026-12-29T13:28:03.416Z",
+  "title": "الانسحاب من فرصة تدريبية - مهارات - أفراد | هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

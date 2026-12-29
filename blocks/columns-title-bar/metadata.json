@@ -1,0 +1,24 @@
+{
+  "variantName": "columns-title-bar",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + link",
+    "purpose": "Page title on one side and a CTA button on the other"
+  },
+  "contentPattern": {
+    "structure": "One row: [title heading | CTA link]"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_e028719b0402"
+  ],
+  "usage": "Top of service/participation pages.",
+  "reuseGuidance": "Fixed two-cell layout.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

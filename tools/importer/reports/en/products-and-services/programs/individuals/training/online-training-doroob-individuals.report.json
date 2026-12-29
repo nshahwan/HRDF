@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/training/online-training-doroob-individuals/",
+  "path": "en/products-and-services/programs/individuals/training/online-training-doroob-individuals",
+  "timestamp": "2026-12-29T10:57:01.043Z",
+  "title": "Doroob for E-Learning | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "tabs-product",
+    "service-rating",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

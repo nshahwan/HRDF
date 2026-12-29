@@ -1,0 +1,24 @@
+{
+  "variantName": "columns-intro",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image + text",
+    "purpose": "Brand logo beside an intro paragraph"
+  },
+  "contentPattern": {
+    "structure": "One row: [logo image | intro text]"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_e2696f7c23cb"
+  ],
+  "usage": "Homepage brand intro.",
+  "reuseGuidance": "Fixed two-cell layout.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

@@ -160,7 +160,10 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
-  document.documentElement.lang = 'en';
+  // Arabic (RTL) at the site root, English (LTR) under /en/
+  const isEnglish = /^\/(content\/)?en(\/|$)/.test(window.location.pathname);
+  document.documentElement.lang = isEnglish ? 'en' : 'ar';
+  document.documentElement.dir = isEnglish ? 'ltr' : 'rtl';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {
@@ -168,32 +171,34 @@ async function loadEager(doc) {
     document.body.classList.add('appear');
     await loadSection(main.querySelector('.section'), waitForFirstImage);
 
-      const loadQuickEdit = async (...args) => {
-    // eslint-disable-next-line import/no-cycle
-    const { default: initQuickEdit } = await import('../tools/quick-edit/quick-edit.js');
-    initQuickEdit(...args);
-  };
+    const loadQuickEdit = async (...args) => {
+      // quick-edit is supplied by the sidekick tooling, not this repository
+      // eslint-disable-next-line import/no-cycle, import/no-unresolved
+      const { default: initQuickEdit } = await import('../tools/quick-edit/quick-edit.js');
+      initQuickEdit(...args);
+    };
 
-  const addSidekickListeners = (sk) => {
-    sk.addEventListener('custom:quick-edit', loadQuickEdit);
-  };
+    const addSidekickListeners = (sk) => {
+      sk.addEventListener('custom:quick-edit', loadQuickEdit);
+    };
 
-  const sk = document.querySelector('aem-sidekick');
-  if (sk) {
-    addSidekickListeners(sk);
-  } else {
+    const sk = document.querySelector('aem-sidekick');
+    if (sk) {
+      addSidekickListeners(sk);
+    } else {
     // wait for sidekick to be loaded
-    document.addEventListener('sidekick-ready', () => {
-    // sidekick now loaded
-      addSidekickListeners(document.querySelector('aem-sidekick'));
-    }, { once: true });
+      document.addEventListener('sidekick-ready', () => {
+        // sidekick now loaded
+        addSidekickListeners(document.querySelector('aem-sidekick'));
+      }, { once: true });
+    }
   }
-}
 
-(() => {
-  const hasQE = new URL(window.location.href).searchParams.has('quick-edit');
-  if (hasQE) import('../tools/quick-edit/quick-edit.js').then((mod) => mod.default());
-})();
+  (() => {
+    const hasQE = new URL(window.location.href).searchParams.has('quick-edit');
+    // eslint-disable-next-line import/no-unresolved
+    if (hasQE) import('../tools/quick-edit/quick-edit.js').then((mod) => mod.default());
+  })();
 
   try {
     /* if desktop (proxy for fast connection) or fonts already loaded, load fonts.css */
@@ -231,6 +236,8 @@ async function loadLazy(doc) {
  */
 function loadDelayed() {
   import('./consent-check.js');
+  // third-party tags: live hosts only (see scripts/integrations.js)
+  import('./integrations.js').then(({ default: loadIntegrations }) => loadIntegrations());
   // load anything that can be postponed to the latest here
 }
 

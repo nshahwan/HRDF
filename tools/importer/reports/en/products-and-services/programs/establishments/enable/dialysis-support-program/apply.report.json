@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/enable/dialysis-support-program/apply/",
+  "path": "en/products-and-services/programs/establishments/enable/dialysis-support-program/apply",
+  "timestamp": "2026-12-29T13:15:05.409Z",
+  "title": "Appling for Dialysis Support - Establishments | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

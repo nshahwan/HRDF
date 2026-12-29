@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/other/jadarat/oppurtunites-mangement/",
+  "path": "en/products-and-services/programs/establishments/other/jadarat/oppurtunites-mangement",
+  "timestamp": "2026-12-29T13:15:15.958Z",
+  "title": "Oppurtunites Mangement",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

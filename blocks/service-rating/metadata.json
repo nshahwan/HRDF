@@ -1,0 +1,24 @@
+{
+  "variantName": "service-rating",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "large",
+    "structure": "field + list",
+    "purpose": "Average star rating, review count and Rate this service button with rating form"
+  },
+  "contentPattern": {
+    "structure": "Row 1: [summary text | average (0-5) | review count]. Row 2: button label. Row 3 (optional): [panel heading + description | submit label]. Row 4 (optional): thank-you message."
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_bdb49f8a13fe"
+  ],
+  "usage": "Bottom of service/product pages.",
+  "reuseGuidance": "Ratings are stored locally and emitted as a `service-rating` event; no backend is wired. Sort-by dropdown instances in the catalog cluster are not this block.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

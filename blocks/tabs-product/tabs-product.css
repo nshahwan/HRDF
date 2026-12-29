@@ -1,0 +1,250 @@
+/* tabs-product: source "programe-details" Bootstrap row > col-12 with nav-tabs.details-tab */
+.tabs-product {
+  display: flow-root;
+  margin-inline: -12px;
+  color: var(--text-color);
+}
+
+/* the source description column's 48px bottom margin (mb-5) before the tabs row; padding so it
+   adds to, rather than collapses with, the description's 16px paragraph margin (64px total) */
+.default-content-wrapper + .tabs-product-wrapper .tabs-product {
+  padding-block-start: 48px;
+}
+
+/* the source column's 12px gutter sits on the block's children */
+.tabs-product .tabs-product-header,
+.tabs-product .tabs-product-panel {
+  margin-inline: 12px;
+}
+
+/* block title, e.g. "Product Details" (size/line-height come from the global h2) */
+.tabs-product .tabs-product-header :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0 0 8px;
+}
+
+/* tab list: 3px gray rule under the tabs. The rule is drawn as a background so the
+   2px padding keeps the focus ring visible inside the horizontal scroller. */
+.tabs-product .tabs-product-list {
+  display: grid;
+  grid-auto-columns: minmax(max-content, 1fr);
+  grid-auto-flow: column;
+  margin: 48px 10px 24px;
+  padding: 2px 2px 3px;
+  overflow-x: auto;
+  background: linear-gradient(var(--brand-gray-300), var(--brand-gray-300)) no-repeat center bottom / calc(100% - 4px) 3px;
+}
+
+.tabs-product .tabs-product-tab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  gap: 4px;
+  margin: 0;
+  padding: 8px 10px 12px;
+  border: 0;
+  border-radius: 6px 6px 0 0;
+  background-color: transparent;
+  color: var(--brand-slate);
+  font-family: var(--body-font-medium);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  text-align: start;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tabs-product .tabs-product-tab:focus-visible {
+  outline: 0;
+  box-shadow: 0 0 0 2px var(--text-color);
+}
+
+/* active / hover indicator: 3px green bar over the gray rule */
+.tabs-product .tabs-product-tab::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: -2px;
+  height: 3px;
+  background-color: var(--brand-green);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tabs-product .tabs-product-tab[aria-selected='true'] {
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+}
+
+.tabs-product .tabs-product-tab[aria-selected='true']::after {
+  opacity: 1;
+}
+
+.tabs-product .tabs-product-tab:not([aria-selected='true']):hover {
+  background-color: var(--brand-gray-100);
+  color: var(--text-color);
+}
+
+.tabs-product .tabs-product-tab:not([aria-selected='true']):hover::after {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tabs-product .tabs-product-tab {
+    transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out;
+  }
+
+  .tabs-product .tabs-product-tab::after {
+    transition: opacity 0.3s ease-in-out;
+  }
+}
+
+@media (forced-colors: active) {
+  .tabs-product .tabs-product-tab[aria-selected='true']::after {
+    background-color: SelectedItem;
+    forced-color-adjust: none;
+  }
+
+  .tabs-product .tabs-product-tab:focus-visible {
+    outline: 2px solid;
+  }
+}
+
+/* panels: contain their last margin, then the column's 24px bottom margin */
+.tabs-product .tabs-product-panel {
+  display: flow-root;
+  margin-block-end: 24px;
+}
+
+.tabs-product .tabs-product-panel[aria-hidden='true'] {
+  display: none;
+}
+
+.tabs-product .tabs-product-panel :is(p, li) {
+  line-height: 24px;
+}
+
+.tabs-product .tabs-product-panel p {
+  margin: 0 0 16px;
+}
+
+/* sub-headings in panels (e.g. "Other" tab): source h4 is 20px Regular */
+.tabs-product .tabs-product-panel h4 {
+  margin: 0 0 8px;
+  font-family: var(--body-font-family);
+  font-size: 20px;
+  line-height: 34px;
+}
+
+/* FAQ accordion (source .accordion.mb-4: rule under every item, 16px 20px question buttons);
+   the 24px bottom margin stays when it is the panel's last child, adding to the panel's 24px */
+.tabs-product .tabs-product-faq {
+  margin-block-end: 24px;
+}
+
+.tabs-product .tabs-product-faq-item {
+  border-block-end: 1px solid var(--brand-gray-300);
+}
+
+.tabs-product .tabs-product-faq-heading {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.tabs-product .tabs-product-faq-button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 16px 20px;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--text-color);
+  font-family: var(--body-font-semibold);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27.2px;
+  text-align: start;
+  cursor: pointer;
+}
+
+/* chevron (16px, rotates when open) */
+.tabs-product .tabs-product-faq-button::after {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-inline-start: auto;
+  background-color: currentcolor;
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 8'%3E%3Cpath d='M1.5 1.5 6.5 6.4l5-4.9' fill='none' stroke='%23000' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.tabs-product .tabs-product-faq-button[aria-expanded='true']::after {
+  transform: rotate(180deg);
+}
+
+.tabs-product .tabs-product-faq-button:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 0;
+}
+
+.tabs-product .tabs-product-faq-animating {
+  overflow: hidden;
+}
+
+.tabs-product .tabs-product-faq-body {
+  padding: 16px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tabs-product .tabs-product-faq-button::after {
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .tabs-product .tabs-product-faq-panel {
+    transition: height 0.35s ease;
+  }
+
+  /* tab switch fade (source Bootstrap .fade), only after the reader changes tab */
+  .tabs-product.tabs-product-switched .tabs-product-panel[aria-hidden='false'] {
+    animation: tabs-product-fade 0.15s linear;
+  }
+}
+
+@media (forced-colors: active) {
+  .tabs-product .tabs-product-faq-button::after {
+    background-color: CanvasText;
+    forced-color-adjust: none;
+  }
+}
+
+@keyframes tabs-product-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (width >= 900px) {
+  .tabs-product .tabs-product-list {
+    display: flex;
+  }
+
+  .tabs-product .tabs-product-tab {
+    flex: 0 0 auto;
+    justify-content: normal;
+    margin-block-end: -1px;
+    padding: 12px 16px;
+  }
+
+  .tabs-product .tabs-product-tab::after {
+    inset-block-end: -1px;
+  }
+}

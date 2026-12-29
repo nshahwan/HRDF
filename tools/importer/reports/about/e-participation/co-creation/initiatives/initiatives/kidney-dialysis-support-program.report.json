@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/about/e-participation/co-creation/initiatives/initiatives/kidney-dialysis-support-program/",
+  "path": "about/e-participation/co-creation/initiatives/initiatives/kidney-dialysis-support-program",
+  "timestamp": "2026-12-29T10:47:26.301Z",
+  "title": "مبادرة برنامج دعم اجر غسيل الكلى | صندوق تنمية الموارد البشرية",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "page-feedback",
+    "detail-summary"
+  ],
+  "importScript": "35a070b49595"
+}

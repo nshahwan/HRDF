@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/enable/freelance-support-general/",
+  "path": "en/products-and-services/programs/individuals/enable/freelance-support-general",
+  "timestamp": "2026-12-29T10:53:13.102Z",
+  "title": "Freelance Support For registrants on the Bahr platform | HRDF - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "cards-listing",
+    "tabs-product",
+    "service-rating"
+  ],
+  "importScript": "35a070b49595"
+}

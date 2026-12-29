@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/enable/wusool/apply/",
+  "path": "en/products-and-services/programs/individuals/enable/wusool/apply",
+  "timestamp": "2026-12-29T13:18:02.265Z",
+  "title": "Get Service in Transport Support Product - Wusool | Hadf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

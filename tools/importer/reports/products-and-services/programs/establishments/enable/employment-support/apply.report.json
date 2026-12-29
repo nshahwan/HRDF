@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/establishments/enable/employment-support/apply/",
+  "path": "products-and-services/programs/establishments/enable/employment-support/apply",
+  "timestamp": "2026-12-29T13:21:48.256Z",
+  "title": "تقديم طلب الدعم - دعم التوظيف | هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "a0c9d2d5659d"
+}

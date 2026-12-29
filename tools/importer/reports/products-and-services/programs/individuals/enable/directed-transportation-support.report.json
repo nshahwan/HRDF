@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/enable/directed-transportation-support/",
+  "path": "products-and-services/programs/individuals/enable/directed-transportation-support",
+  "timestamp": "2026-12-29T11:02:41.774Z",
+  "title": "دعم النقل الموجه | صندوق تنمية الموارد البشرية - هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "cards-listing",
+    "tabs-product",
+    "service-rating"
+  ],
+  "importScript": "35a070b49595"
+}

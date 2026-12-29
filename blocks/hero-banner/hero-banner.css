@@ -1,0 +1,106 @@
+/* hero-banner: full-bleed homepage hero (source .hero.hero--banner) */
+
+/* break out of the 1320px section container */
+main > .section.hero-banner-container > .hero-banner-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.hero-banner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 240px;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #074d31;
+  color: var(--text-color);
+}
+
+.hero-banner .hero-banner-media {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero-banner .hero-banner-media picture,
+.hero-banner .hero-banner-media img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-banner .hero-banner-content {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  padding-block: 0 20px;
+  padding-inline: 12px;
+}
+
+/* tagline (source .hero-description h2) */
+.hero-banner .hero-banner-content p:not(.hero-banner-cta),
+.hero-banner .hero-banner-content :is(h1, h2, h3) {
+  margin: 0;
+  font-family: var(--body-font-semibold);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 35.2px;
+  color: #fff;
+}
+
+/* optional CTA: keeps the global primary button, sized to its label */
+.hero-banner .hero-banner-content .hero-banner-cta {
+  display: flex;
+  margin: 0;
+  align-items: flex-start;
+}
+
+main .hero-banner .hero-banner-cta a.button:any-link {
+  width: auto;
+  height: auto;
+}
+
+@media (width >= 768px) {
+  .hero-banner {
+    height: 480px;
+  }
+}
+
+@media (width >= 900px) {
+  .hero-banner .hero-banner-content {
+    max-inline-size: 1192px;
+    padding-block: 0 57px;
+    padding-inline: 72px;
+  }
+
+  .hero-banner .hero-banner-content p:not(.hero-banner-cta),
+  .hero-banner .hero-banner-content :is(h1, h2, h3) {
+    font-size: 37.44px;
+    line-height: 59.904px;
+  }
+}
+
+@media (width >= 1200px) {
+  .hero-banner {
+    height: 753px;
+  }
+}
+
+/* English source (/en/): the tagline is a plain paragraph (.hero-description p, 16px/24px
+   Regular, 50px below, full container width); the Arabic source uses the h2 title above. */
+.hero-banner:lang(en) .hero-banner-content {
+  max-inline-size: none;
+}
+
+.hero-banner:lang(en) .hero-banner-content p:not(.hero-banner-cta) {
+  margin-block-end: 50px;
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+}

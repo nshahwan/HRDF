@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/establishments/enable/childcare-support-for-working-women/",
+  "path": "en/products-and-services/programs/establishments/enable/childcare-support-for-working-women",
+  "timestamp": "2026-12-29T11:09:52.207Z",
+  "title": "Qurrah - Children Hospitality Support - Establishments | Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "cards-listing",
+    "tabs-product",
+    "service-rating"
+  ],
+  "importScript": "35a070b49595"
+}

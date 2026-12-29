@@ -1,0 +1,30 @@
+{
+  "variantName": "carousel-tabbed",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading + list + button + text + link",
+    "purpose": "Heading with tabs, each tab a carousel of cards, dot indicators and View all link"
+  },
+  "contentPattern": {
+    "structure": "Row 1 (single cell): heading, description, optional background picture, trailing View all link. Then one row per card: [tab label | card image (optional) | card body: date/title/text, Details link]. Rows with the same tab label form one tab. [tab label | /fragments/... link] loads a fragment instead of a card."
+  },
+  "options": [
+    {
+      "class": "image-green-dark-light",
+      "label": "Image Green Dark Light"
+    }
+  ],
+  "memberVariantIds": [
+    "v_2b882976f478",
+    "v_8948985c1203"
+  ],
+  "usage": "Homepage programs and media center sections.",
+  "reuseGuidance": "Use `image-green-dark-light` when the intro picture is a full-bleed background. The source sort combobox is not reproduced (dynamic listing).",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

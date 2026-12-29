@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/about/e-participation/co-creation/",
+  "path": "about/e-participation/co-creation",
+  "timestamp": "2026-12-29T10:47:02.691Z",
+  "title": "التطوير المشترك والأفكار | صندوق تنمية الموارد البشرية - هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback"
+  ],
+  "importScript": "35a070b49595"
+}

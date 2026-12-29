@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/training/online-training-doroob-individuals/webinar/",
+  "path": "products-and-services/programs/individuals/training/online-training-doroob-individuals/webinar",
+  "timestamp": "2026-12-29T11:20:24.300Z",
+  "title": "الجلسات المباشرة - دروب - أفراد | هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "service-rating",
+    "service-detail"
+  ],
+  "importScript": "e0d6bd7530df"
+}

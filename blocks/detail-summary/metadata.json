@@ -1,0 +1,30 @@
+{
+  "variantName": "detail-summary",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + list + text",
+    "purpose": "Detail page body with description and a facts sidebar card"
+  },
+  "contentPattern": {
+    "structure": "Row 1: [main content — title, tag list, description, links | optional pre-built sidebar]. Then one row per fact: [icon | label | value], [label | value], or a single cell (status badge/note)."
+  },
+  "options": [
+    {
+      "class": "green-dark",
+      "label": "Green Dark"
+    }
+  ],
+  "memberVariantIds": [
+    "v_94478c24daba",
+    "v_22fafc358b20"
+  ],
+  "usage": "Event and initiative detail pages.",
+  "reuseGuidance": "Use `green-dark` for initiative detail (divided facts list).",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

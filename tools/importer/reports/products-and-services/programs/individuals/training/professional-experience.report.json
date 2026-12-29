@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/training/professional-experience/",
+  "path": "products-and-services/programs/individuals/training/professional-experience",
+  "timestamp": "2026-12-29T11:08:15.575Z",
+  "title": "التجربة المهنية | صندوق تنمية الموارد البشرية - هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "tabs-product",
+    "service-rating",
+    "cards-listing"
+  ],
+  "importScript": "35a070b49595"
+}

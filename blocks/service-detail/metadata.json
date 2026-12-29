@@ -1,0 +1,24 @@
+{
+  "variantName": "service-detail",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + link + list + text + button + video",
+    "purpose": "E-service description with tabbed steps/requirements, video and a facts/contact sidebar"
+  },
+  "contentPattern": {
+    "structure": "1-cell rows first: description and SLA link. 2-cell rows: tabs [tab label | panel content or /fragments/ link]. 3-cell rows: sidebar facts [icon | label | value]. Later 1-cell rows: a lone YouTube/Vimeo/mp4 link = video in main column; anything else (Contact Information heading, download button) = sidebar item."
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_b42192a5b317"
+  ],
+  "usage": "E-service detail pages.",
+  "reuseGuidance": "Keep row order as on the source page.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

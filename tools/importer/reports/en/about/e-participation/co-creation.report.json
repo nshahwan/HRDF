@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/about/e-participation/co-creation/",
+  "path": "en/about/e-participation/co-creation",
+  "timestamp": "2026-12-29T10:47:46.208Z",
+  "title": "Joint Development and Ideas | Human Resources Development Fund - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback"
+  ],
+  "importScript": "35a070b49595"
+}

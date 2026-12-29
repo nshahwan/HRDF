@@ -1,0 +1,24 @@
+{
+  "variantName": "cards-stats",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text",
+    "purpose": "Row of statistic tiles with icon, number and label"
+  },
+  "contentPattern": {
+    "structure": "One row per tile: [icon | value (number, e.g. \"44 %\") | label]"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_22ac431ae8e8"
+  ],
+  "usage": "Homepage statistics band.",
+  "reuseGuidance": "Values are authored text; no live data.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

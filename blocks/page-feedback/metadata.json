@@ -1,0 +1,24 @@
+{
+  "variantName": "page-feedback",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text",
+    "purpose": "Was-this-page-helpful poll with yes/no buttons and result line"
+  },
+  "contentPattern": {
+    "structure": "Row 1: question. Row 2: [Yes label | No label]. Row 3 (optional): result summary text. Row 4 (optional): thank-you message."
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_058c06a2ca2e"
+  ],
+  "usage": "Bottom of nearly every page.",
+  "reuseGuidance": "Answers are stored locally and emitted as a `page-feedback` event; no backend is wired.",
+  "sourceUrl": "https://www.hrdf.org.sa/",
+  "rtl": "Layout uses logical properties; works in Arabic RTL and English LTR."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/other/nine-tenths-program/bahr-e-payment/",
+  "path": "products-and-services/programs/individuals/other/nine-tenths-program/bahr-e-payment",
+  "timestamp": "2026-12-29T11:19:15.951Z",
+  "title": "الدفع الإلكتروني في منصة بحر - تسعة أعشار | هدف",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "page-feedback",
+    "page-feedback",
+    "service-rating",
+    "service-detail",
+    "cards-listing"
+  ],
+  "importScript": "e0d6bd7530df"
+}

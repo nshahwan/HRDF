@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/enable/directed-transportation-support/",
+  "path": "en/products-and-services/programs/individuals/enable/directed-transportation-support",
+  "timestamp": "2026-12-29T10:52:27.264Z",
+  "title": "Directed Transport Support | Human Resources Development Fund - Hadaf",
+  "template": "service-page",
+  "blocks": [
+    "breadcrumb-tools",
+    "columns-title-bar",
+    "page-feedback",
+    "page-feedback",
+    "cards-listing",
+    "cards-listing",
+    "tabs-product",
+    "service-rating"
+  ],
+  "importScript": "35a070b49595"
+}
